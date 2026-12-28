@@ -1,0 +1,90 @@
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+    "copyFormatting": "none",
+    "copyOnSelect": false,
+    "defaultProfile": "{c147c730-f5f1-4140-9bfd-6d780554ce93}",
+    "disableAnimations": true,
+    "launchMode": "focus",
+    "disabledProfileSources": ["Windows.Terminal.Azure"],
+    "theme": "Stavros Dark",
+    "actions": [],
+    "keybindings":
+    [
+        { "id": "Terminal.CopyToClipboard", "keys": "ctrl+c" },
+        { "id": "Terminal.FindText", "keys": "ctrl+shift+f" },
+        { "id": "Terminal.PasteFromClipboard", "keys": "ctrl+v" }
+    ],
+    "newTabMenu": [ { "type": "remainingProfiles" } ],
+    "profiles":
+    {
+        "defaults":
+        {
+            "colorScheme": "Stavros Dark",
+            "font": { "face": "Noto Sans Mono", "size": 11 },
+            "padding": "8",
+            "bellStyle": "none",
+            "useAcrylic": false,
+            "opacity": 90,
+            "scrollbarState": "hidden"
+        },
+        "list":
+        [
+            {
+                "guid": "{c147c730-f5f1-4140-9bfd-6d780554ce93}",
+                "name": "Git Bash",
+                "commandline": "\"C:\\Program Files\\Git\\bin\\bash.exe\" -i -l",
+                "icon": "C:\\Program Files\\Git\\clangarm64\\share\\git\\git-for-windows.ico",
+                "startingDirectory": "%USERPROFILE%",
+                "hidden": false
+            },
+            {
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "name": "Windows PowerShell",
+                "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                "hidden": false
+            },
+            {
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "name": "Command Prompt",
+                "commandline": "%SystemRoot%\\System32\\cmd.exe",
+                "hidden": false
+            }
+        ]
+    },
+    "schemes":
+    [
+        {
+            "name": "Stavros Dark",
+            "background": "#282726",
+            "foreground": "#cecdc3",
+            "cursorColor": "#ec8b49",
+            "selectionBackground": "#403e3c",
+            "black": "#100f0f",
+            "red": "#d14d41",
+            "green": "#879a39",
+            "yellow": "#d0a215",
+            "blue": "#4385be",
+            "purple": "#ce5d97",
+            "cyan": "#3aa99f",
+            "white": "#cecdc3",
+            "brightBlack": "#575653",
+            "brightRed": "#e8705f",
+            "brightGreen": "#a0af54",
+            "brightYellow": "#dfb431",
+            "brightBlue": "#66a0c8",
+            "brightPurple": "#e47da8",
+            "brightCyan": "#5abdac",
+            "brightWhite": "#fffcf0"
+        }
+    ],
+    "themes":
+    [
+        {
+            "name": "Stavros Dark",
+            "window": { "applicationTheme": "dark" },
+            "tabRow": { "background": "#282726FF", "unfocusedBackground": "#282726FF" },
+            "tab": { "background": "terminalBackground", "unfocusedBackground": "#343331FF", "showCloseButton": "hover" }
+        }
+    ]
+}
