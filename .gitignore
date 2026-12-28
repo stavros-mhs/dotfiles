@@ -1,0 +1,6 @@
+# ignoring passwords
+*.kdbx
+keepassxc.ini
+id_*
+*.key
+*.pem
