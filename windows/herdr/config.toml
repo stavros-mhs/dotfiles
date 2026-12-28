@@ -1,0 +1,19 @@
+onboarding = false
+# Herdr: defaults, except colors follow the terminal (stavros-mhs.com dark mode)
+# and the window title is lower case.
+
+[theme]
+# Use the terminal's own colors instead of Catppuccin.
+name = "terminal"
+
+[ui]
+# Accent from the dark theme of stavros-mhs.com.
+accent = "#ec8b49"
+# Title Herdr writes to the outer terminal (default "{hostname}: {workspace}").
+window_title = "stavros: {workspace}"
+
+[terminal]
+# New panes open Git Bash (default: $SHELL, which is PowerShell here).
+default_shell = 'C:\Program Files\Git\bin\bash.exe'
+# Login shell, like the Git Bash profile in Windows Terminal (bash -l).
+shell_mode = "login"
