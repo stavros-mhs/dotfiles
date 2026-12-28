@@ -1,0 +1,113 @@
+/* Fonts from stavros-mhs.com (local copies in ./fonts, no downloads). */
+@font-face { font-family: 'Noto Sans Mono'; font-weight: 400; src: url('./fonts/noto-sans-mono-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Noto Sans Mono'; font-weight: 700; src: url('./fonts/noto-sans-mono-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Noto Sans Mono'; font-weight: 400; src: url('./fonts/noto-sans-mono-symbols-400.woff2') format('woff2'); unicode-range: U+2190-2193, U+2500-257F, U+25B8, U+25BE; }
+
+/* Bar font: Noto Sans Mono, as on stavros-mhs.com. */
+:root { --font: 'Noto Sans Mono', 'Cascadia Mono', Consolas, monospace; }
+
+/* Colors: dark theme of stavros-mhs.com (assets/css/style.css), inspired by Flexoki
+   (Steph Ango, MIT, stephango.com/flexoki). */
+:root {
+  --bg: #282726;
+  --surface: #343331;
+  --text: #cecdc3;
+  --muted: #b7b5ac;
+  --rule: #403e3c;
+  --accent: #ec8b49;
+  --accent-text: #282726;
+  --warn: #f9ae77;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  /* No animations or transitions. */
+  transition: none !important;
+  animation: none !important;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 12px;
+  cursor: default;
+  user-select: none;
+}
+
+.bar {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  height: 100%;
+  padding: 0 10px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.left,
+.right {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.right {
+  justify-self: end;
+  gap: 14px;
+}
+
+.workspace {
+  min-width: 22px;
+  padding: 2px 6px;
+  border: none;
+  border-radius: 2px;
+  background: var(--surface);
+  color: var(--muted);
+  font: inherit;
+  cursor: pointer;
+}
+
+.workspace.displayed {
+  color: var(--text);
+}
+
+.workspace.focused {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+.tag {
+  margin-left: 6px;
+  padding: 2px 6px;
+  border-radius: 2px;
+  background: var(--surface);
+  color: var(--accent);
+}
+
+.label {
+  color: var(--muted);
+  margin-right: 4px;
+}
+
+.time {
+  font-weight: 600;
+}
+
+.warn {
+  color: var(--warn);
+}
+
+/* Battery icon sits on the text baseline. */
+.batt {
+  vertical-align: -1px;
+}
+
+/* No network: "offline" in the accent orange. */
+.offline {
+  color: var(--accent);
+}
