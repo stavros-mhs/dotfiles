@@ -1,0 +1,5 @@
+# Keep Git for Windows' default key bindings
+$include /etc/inputrc
+
+# No bell: a completion with no match used to flash the terminal
+set bell-style none
