@@ -1,0 +1,20 @@
+;; Colemak-DH letters on the laptop's built-in keyboard only.
+;; Matches the Chocofi's _CHARS layer (dotfiles chocofi/keymap.c).
+;; Only letter keys (and ;) are listed; every other key passes through untouched.
+;; Emergency off switch (built into kanata): hold Left Ctrl + Space + Esc.
+
+(defcfg
+  process-unmapped-keys no
+)
+
+(defsrc
+  e r t y u i o p
+  s d f h j k l ;
+  v b n m
+)
+
+(deflayer colemak-dh
+  f p b j l u y ;
+  r s t m n e i o
+  d v k h
+)
