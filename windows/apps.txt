@@ -1,0 +1,19 @@
+# Apps installed by windows\install.ps1 with winget.
+# Format: <winget id>  [arm64]  [optional:<name>]  # comment
+#   arm64            ask winget for the ARM64 build first (falls back to the default if there is none);
+#                    the others have no ARM64 build and run emulated on ARM PCs
+#   optional:<name>  installed only when asked for, e.g. install.ps1 -With kanata,keepassxc
+
+Git.Git                      arm64                      # Git and Git Bash
+Microsoft.WindowsTerminal    arm64                      # terminal
+glzr-io.glazewm                                         # tiling window manager
+glzr-io.zebar                                           # top bar
+Brave.Brave                  arm64                      # browser
+Neovim.Neovim                arm64                      # editor
+OpenJS.NodeJS.LTS            arm64                      # Node.js (for APM)
+Anthropic.ClaudeCode         arm64                      # Claude Code (terminal)
+Fastfetch-cli.Fastfetch      arm64                      # system summary
+Skillbrains.Lightshot                                   # screenshots (x86, emulated on ARM)
+Voidstar.FilePilot                                      # file manager (x64, emulated on ARM)
+jtroo.kanata_gui             arm64   optional:kanata     # Colemak-DH on the laptop keyboard
+KeePassXCTeam.KeePassXC      arm64   optional:keepassxc  # passwords and passkeys
